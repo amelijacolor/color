@@ -29,6 +29,18 @@
     {
       "image": "assets/images/hero-reel-881ce8b9.jpg",
       "label": "Final Card"
+    },
+    {
+      "image": "assets/images/hero-reel-bc82cfce.jpeg",
+      "label": "Lucifer"
+    },
+    {
+      "image": "assets/images/hero-reel-b95b7ad1.jpg",
+      "label": "Predator"
+    },
+    {
+      "image": "assets/images/hero-reel-9012b0a9.jpg",
+      "label": "Natural Order of Things"
     }
   ],
   "before_after": [
@@ -248,7 +260,7 @@
       "notes": ""
     },
     {
-      "festivals_won": 1,
+      "festivals_won": 0,
       "laurels": [
         {
           "festival": "Women X Film Festival",
@@ -276,7 +288,7 @@
       "notes": ""
     },
     {
-      "festivals_won": 1,
+      "festivals_won": 0,
       "laurels": [
         {
           "festival": "Fright Nights",
